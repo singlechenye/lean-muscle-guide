@@ -1,0 +1,46 @@
+# Dependencies and virtual environments
+node_modules/
+.venv/
+venv/
+env/
+target/
+
+# Build outputs and caches
+dist/
+build/
+release/
+out/
+.next/
+.nuxt/
+.turbo/
+coverage/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.gradle/
+
+# Local scratch and logs
+.tmp/
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# IDE / OS debris
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+desktop.ini
